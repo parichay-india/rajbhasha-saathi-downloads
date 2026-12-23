@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'; connect-src https: http://localhost:* http://127.0.0.1:*; worker-src 'self'; manifest-src 'self'; img-src 'self' data:">
+<meta name="theme-color" content="#003e42">
+<link rel="icon" href="mark192.png"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="mark180.png"><meta name="apple-mobile-web-app-capable" content="yes"><title>Rajbhasha Saathi 4.3.1 · राजभाषा साथी</title><link rel="stylesheet" href="style.css">
+<script defer src="site.js"></script><script defer src="core.js"></script><script defer src="sha256.js"></script><script defer src="history.js"></script><script defer src="report.js"></script><script defer src="bridge.js"></script><script defer src="iosreport.js"></script><script defer src="paar-data.js"></script><script defer src="paar.js"></script><script defer src="indic-data.js"></script><script defer src="pack.js"></script><script defer src="indic.js"></script><script defer src="workspace.js"></script><script defer src="providers.js"></script><script defer src="offline.js"></script><script defer src="app.js"></script>
+</head>
+<body class="signedOut">
+<div id="shell">
+<header><div class="wrap top"><button id="home" data-page="write" aria-label="Rajbhasha Saathi home"><span class="monogram" lang="hi">अ</span><span>Rajbhasha <b>Saathi</b><small lang="hi">राजभाषा साथी</small></span></button>
+<nav aria-label="Workspace"><button data-page="write" aria-current="page"><svg class="ico" width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M15 5l4 4M4 20l5-1 12-12-4-4L5 15z M14 20h7"/></svg> Write</button><button data-page="library"><svg class="ico" width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M6 4a1 1 0 011-1h10a1 1 0 011 1v17l-6-4-6 4z"/></svg> Saved</button><button data-page="usage"><svg class="ico" width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M4 19V9m5 10V4m5 15v-7m5 7V7"/></svg> My Hindi</button><button data-page="setup"><svg class="ico" width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M4 7h8m5 0h3M4 17h3m5 0h8 M12 7a2.5 2.5 0 1 1 5 0 2.5 2.5 0 1 1-5 0 M7 17a2.5 2.5 0 1 1 5 0 2.5 2.5 0 1 1-5 0"/></svg> Setup</button></nav>
+<div class="topEnd"><div id="branding"><img src="saillogo.webp" alt="SAIL"></div><button id="accountBadge" data-page="account"><svg class="ico" width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M4 20q0-6 8-6t8 6 M8 7a4 4 0 1 1 8 0 4 4 0 1 1-8 0"/></svg> <span id="accountName">Sign in</span></button></div></div></header>
+<main class="wrap">
+<section id="write" class="page">
+<div class="hero">
+<div><div id="mode" class="kicker">BILINGUAL WORKSPACE</div><h1>English to <em>हिंदी</em></h1><p id="introText">Write once. Share in both languages.</p></div>
+<svg class="kite" viewBox="0 0 320 128" fill="none" aria-hidden="true">
+<circle cx="204" cy="67" r="56" fill="#ffebc8"/><path fill="#f7ba66" d="M159 93a45 45 0 0190 0"/>
+<path d="M-4 130C14 100 55 116 93 105S156 80 193 96s69-16 115-4l16 42" fill="#cceade"/>
+<path d="M28 135Q95 88 166 113T320 91v40" fill="#78c6ac"/><path d="M168 138q83-47 152-26v22" fill="#1a8b78"/>
+<path d="M18 76C90 108 126 95 106 75c-17-17-23 33 27 16 22-7 22-34 32-38" stroke="#107669" stroke-dasharray="4 5" stroke-linecap="round" stroke-width="1.6"/>
+<g class="fly"><path d="M141 38 193 13l9 48-44 11z" fill="#ff753e"/><path d="m193 13-25 34 34 14z" fill="#ffaf70"/><path d="m141 38 27 9-10 25z" fill="#f04822"/><path d="m168 47-10 25 44-11" fill="#eb6028"/><path d="m193 13-35 59m-17-34q33-2 61 23" stroke="#fff7e1" stroke-width="1.6"/><path d="m158 72 1 11-12-4z" fill="#00685f"/></g>
+<path d="M49 40q6-9 14-3 6-17 19 0 8-3 11 3zM239 64q7-8 12-5 8-13 17 0 7 0 9 5z" fill="#caf0e4"/>
+<path d="M119 16v10m-5-5h10m132 1v12m-6-6h12m-211 35v7m-4-3h8" stroke="#e99838" stroke-width="2.5" stroke-linecap="round"/>
+</svg>
+<button id="today" class="goal"><span id="ring"><span id="percent">0%</span></span><span class="goalcopy"><small>Today's Hindi</small><strong><b id="todayWords">0</b> <span id="target">/ 100 words</span></strong><small id="todayChars">0 characters</small></span><span class="goalStreak"><svg class="ico" width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M12 22c10-2 9-10 5-14 0 3-2 4-2 4 0-5-2-8-6-10 1 6-5 8-5 13 0 4 4 7 8 7zM10 21c-2-3 0-5 2-7 1 2 4 4 2 7"/></svg> <b id="streak">0</b><small>days</small></span></button>
+</div>
+<div class="desk">
+<div class="modeRow"><div class="switch" aria-label="Translation method"><button id="device" aria-pressed="true"><svg class="ico" width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M5 12V5l7-3 7 3v7q0 6-7 10-7-4-7-10z M8.5 11.5l2.5 2.5 4.5-5"/></svg> Offline</button><button id="byok" aria-pressed="false"><svg class="ico" width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M13 12a6 6 0 1 0-1-2l-9 9v2h4l1-3h3v-3h2z M16 7h.1"/></svg> My API</button></div>
+<select id="model" aria-label="Offline model"><option value="quality">Quality · IndicTrans2</option><option value="quick">Quick · Paar</option></select>
+<button id="onlineChoice" class="link" data-tab="api" hidden>Choose provider</button>
+<span id="connection"><i></i><span id="route">On this device</span></span></div>
+<div id="workbar" hidden><div id="progress"></div></div>
+<div class="editors">
+<div class="editor"><div class="title"><b><span class="lang">A</span>English</b><button id="clear" class="link">Clear</button></div>
+<textarea id="en" placeholder="Type or paste English here…" spellcheck="false" maxlength="12000" aria-label="English" autocomplete="off" autocapitalize="off" autocorrect="off"></textarea>
+<div id="examples"><small>Try</small><button id="sample">Office order</button><button id="meeting">Meeting</button><button id="circular">Circular</button></div>
+<div class="bottom"><small id="length">0 / 12,000</small><button id="cancel" hidden>Cancel</button><button id="translate" class="primary" aria-keyshortcuts="Control+Enter Meta+Enter Control+Shift+H" title="Translate (Ctrl + Enter or ⌘ + Enter)">Translate <svg class="ico" width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></button></div></div>
+<div class="editor right"><div class="title"><b><span class="lang">अ</span>हिंदी</b><small id="resultTag">Editable draft</small></div>
+<textarea id="hi" lang="hi" placeholder="हिंदी अनुवाद यहाँ दिखाई देगा…" spellcheck="false" aria-label="Hindi" readonly maxlength="30000" autocomplete="off" autocorrect="off"></textarea>
+<div class="bottom"><small id="count">0 words · 0 characters</small><button id="copyHi" class="link"><svg class="ico" width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M9 10a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H10a1 1 0 0 1-1-1z M15 6V3H3v12h3"/></svg> Copy Hindi</button></div></div>
+</div>
+<div id="checks" class="warning" hidden></div><div id="flag" class="warning" hidden>Check reference numbers, names and long sentences before use.</div>
+<div class="compose">
+<div class="place"><b>Hindi placement</b>
+<div class="switch" role="group" aria-label="Hindi placement">
+<button id="above" aria-pressed="false" title="Place Hindi before English"><span aria-hidden="true">↑</span> Add Above</button>
+<button id="below" aria-pressed="true" title="Place Hindi after English"><span aria-hidden="true">↓</span> Add Below</button>
+</div></div>
+<div class="mailChoice"><label for="isEmail"><input type="checkbox" id="isEmail" autocomplete="off">This is an email</label><button id="editSignature" class="link" data-tab="signatureTab">Set signature</button></div>
+</div>
+<div id="signatureNote" role="status" hidden></div>
+<div class="tray"><div id="previewLabel"><small>DOCUMENT ORDER</small><span><span id="firstLang">English</span> <i id="sepDemo">────</i> <span id="lastLang">हिंदी</span></span></div>
+<div class="actions"><button id="save"><svg class="ico" width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M6 4a1 1 0 011-1h10a1 1 0 011 1v17l-6-4-6 4z"/></svg> Save</button><button id="copyBoth" class="primary"><svg class="ico" width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M9 10a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H10a1 1 0 0 1-1-1z M15 6V3H3v12h3"/></svg> Copy both</button><button id="insert" class="primary" aria-describedby="insertInfo" disabled>Insert Hindi ↓</button></div></div>
+<div id="insertInfo" role="status" aria-live="polite"></div>
+</div><div class="under"><span id="help"></span><button class="link" id="writeAccount" data-page="account">My account</button></div>
+</section>
+<section class="page" id="usage" hidden><div class="sectiontop"><div><div class="kicker">YOUR PROGRESS</div><h1>My Hindi</h1></div><div class="actions"><button id="syncNow">Sync now</button><button id="xlsx">Excel ↓</button><button id="pdf" class="primary">PDF ↓</button></div></div>
+<div class="sheet"><div id="filters" class="switch"><button data-range="day">Today</button><button data-range="week">Week</button><button data-range="month">Month</button><button data-range="year">Year</button><button data-range="custom">Custom</button></div>
+<div id="custom" hidden><label>From<input id="from" type="date"></label><label>Through<input id="through" type="date"></label></div><p id="period"></p><div id="stats"></div><div id="chart"></div><div id="table"></div></div>
+<div class="sheet activity" id="countPanel">
+<div class="actHead"><div><div class="kicker">INCLUDED IN REPORTS</div><h2>Translation history</h2></div>
+<span id="selectedTotal" role="status"></span></div>
+<p class="actNote">Each English text counts once, on its first successful copy or insertion. Uncheck an entry to exclude it from all totals. Check it again to restore it.</p>
+<div class="dayTools"><label for="historyDay">Day · IST<input type="date" id="historyDay"></label>
+<div class="dayNav"><button id="olderDay" aria-label="Previous active day">←</button><button id="historyToday">Today</button><button id="newerDay" aria-label="Next active day">→</button></div>
+<div class="dayToolsEnd"><button id="restoreDay" class="link">Include all</button><button id="resetDay">Reset day</button></div></div>
+<div id="entryRows"></div><button class="link" id="moreHistory" hidden>Show more</button>
+<details class="privacyHistory"><summary>Find a translation or manage previews</summary>
+<p>Only counts, dates, method and a text fingerprint sync for history. To find a specific entry from any device, paste the original English here. It stays on this device.</p>
+<div class="match"><textarea rows="2" id="lookupText" placeholder="Paste original English" aria-label="Find by original English" maxlength="12000" spellcheck="false"></textarea><button id="lookupEntry">Find entry</button></div>
+<label class="previewChoice"><input type="checkbox" id="showSnippets"> Keep short English previews on this device after closing Saathi</label><p>Off by default. Turning this off clears stored previews here. Never enable it for confidential text.</p></details>
+</div>
+<div class="sheet badges"><h2>Milestones</h2><p id="best"></p><div id="badges"></div></div><p>The same English text counts only once across your devices, even on another day. Extra spaces and line breaks do not change the match. Letter case and punctuation matter. For email drafts, the saved signature contributes its Hindi words and characters. Saathi cannot see when an email is sent. Characters include Devanagari letters and marks. Figures and punctuation are excluded. Dates use India time.</p></section>
+<section class="page" id="library" hidden><div class="sectiontop"><div><div class="kicker">YOUR COLLECTION</div><h1>Saved</h1></div><button data-page="write" class="primary"><svg class="ico" width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M15 5l4 4M4 20l5-1 12-12-4-4L5 15z M14 20h7"/></svg> New draft</button></div><div class="cols"><div class="sheet"><h2>Bilingual drafts</h2><p id="libraryNote"></p><input type="search" id="search" placeholder="Find a saved draft" aria-label="Find a saved draft"><div id="drafts"></div></div>
+<div class="sheet"><h2>Office phrases</h2><p>Save an approved translation for a whole heading, line or sentence. Both offline models use it automatically.</p>
+<label>English phrase<input id="term" maxlength="180" spellcheck="false" placeholder="Monthly review" autocomplete="off"></label>
+<label>Approved Hindi<input id="meaning" maxlength="280" lang="hi" spellcheck="false" placeholder="मासिक समीक्षा" autocomplete="off"></label>
+<button id="addTerm" class="primary">Save phrase</button><div id="terms"></div></div></div></section>
+<section class="page" id="setup" hidden><div class="sectiontop"><div><div class="kicker">PERSONALISE SAATHI</div><h1>Setup</h1></div></div>
+<div class="switch tabs"><button id="tabPrefs" data-tab="prefs" aria-pressed="true">Preferences</button><button id="tabSignature" data-tab="signatureTab">Email signature</button><button id="tabWeights" data-tab="weights">Offline models</button><button id="tabApi" data-tab="api">My API</button></div>
+<div id="prefs" class="tab cols"><div class="sheet"><h2>Make it yours</h2><label>Display name<input id="display" maxlength="48" placeholder="Your name" autocomplete="off"></label><label>Daily Hindi word goal<input id="goal" type="number" min="1" max="99999" step="1" value="100"></label><label>Edition<select id="brand"><option value="sail">SAIL</option><option value="neutral">Neutral · no logo</option></select></label><label>Separator<select id="rule"><option value="────────────">Solid line</option><option value="------------------------">Dashes</option><option value="— हिंदी —">Hindi label</option></select></label><button id="savePrefs" class="primary">Save preferences</button></div>
+<div class="sheet"><h2>On this device</h2><div id="fastMode"><label>When text is captured<select id="quick"><option value="review">Review first</option><option value="fast">Translate on capture, then review</option></select></label></div><p id="captureHint"></p><p>In Write, choose Translate or press Ctrl + Enter (⌘ + Enter on Mac). Review the order and email choice before using the result.</p><p>Counts, goals, preferences and items you save follow your signed-in account. Drafts you have not saved, API keys and shortcut permissions stay on the current device.</p><button data-page="account"><svg class="ico" width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M4 20q0-6 8-6t8 6 M8 7a4 4 0 1 1 8 0 4 4 0 1 1-8 0"/></svg> My account</button><div id="packInfo"></div></div></div>
+<div id="signatureTab" class="tab cols" hidden>
+<div class="sheet"><h2>Email signature</h2>
+<p>Paste the signature your mail app adds. English and Hindi can appear together.</p>
+<label for="signatureText">Your signature</label>
+<textarea id="signatureText" rows="6" maxlength="4000" placeholder="सादर,&#10;Your name&#10;डिजिटल परिवर्तन प्रभाग&#10;SAIL, Ranchi" autocorrect="off" autocomplete="off" spellcheck="false"></textarea>
+<div class="signatureInfo"><span id="signatureCount" aria-live="polite"></span><small id="sigLength"></small></div>
+<p id="sigChanged" role="status" hidden>Another device updated your signature. Reload it before editing, or keep this version when saving.</p>
+<div class="actions"><button id="saveSignature" class="primary">Save signature</button><button id="removeSignature">Remove</button><button id="reloadSignature" class="link" hidden>Reload saved</button></div>
+<p class="fine">Saving syncs the signature as readable text through your Saathi account. Use only information approved for storage.</p></div>
+<div class="sheet"><h2>When you write an email</h2>
+<p>Select the email body and tick <b>This is an email</b> in Write. Check the extra words shown before you copy or insert the translation.</p>
+<div class="sigSample"><span>Hindi in the message <b>24</b></span><span>Hindi in your signature <b>+ 3</b></span><strong>Example total <b>27 words</b></strong></div>
+<p>Your mail app adds the signature. Saathi uses the saved copy only for counting. It stays out of translation requests and copied text.</p>
+<button class="link" id="backToDraft" data-page="write">← Back to Write</button></div>
+</div>
+<div id="weights" class="tab sheet" hidden><h2>Choose your offline model</h2><p>Quality uses AI4Bharat IndicTrans2 distilled 200M. Quick uses Udgam Labs Paar. Both translate locally, after initial sign-in, without per-request charges.</p><h3 id="modelInfo"></h3>
+<div id="fileZone"><p>Choose the 214.5 MB Saathi-IndicTrans2.bin file from the kit. This adds Quality to this browser or device. Keep at least 500 MB free and allow local storage.</p><label class="file">Choose model file<input type="file" id="importPack"></label></div>
+<div class="actions"><button id="useFast">Use Quick</button><button class="primary" id="useQuality">Use Quality</button></div>
+<p>Weights are checked before use. If your device is short of memory, use Quick. Model installation is local to this app.</p><p class="credit">IndicTrans2 © AI4Bharat, MIT licence · Paar © Udgam Labs LLP, Apache 2.0. Converted for Saathi. See INDIC-NOTICE.txt and PAAR-NOTICE.txt.</p></div>
+<div id="api" class="tab cols" hidden><div class="sheet"><h2>Use your own key</h2><p id="providerStatus">No key connected.</p><label>Provider<select id="provider"><option value="openwebui">Ollama via Open WebUI</option><option value="ollama">Ollama · direct</option><option value="claude">Claude · Anthropic</option><option value="openai">OpenAI · ChatGPT API</option><option value="gemini">Google Gemini</option><option value="azure">Microsoft Azure Translator</option></select></label><label id="hostLabel" hidden>Server address<input type="url" id="providerHost" autocomplete="off" autocapitalize="none" spellcheck="false" maxlength="320" placeholder="https://your-approved-server"></label>
+<p id="providerTip"></p><label><span id="modelLabel">Model ID</span><input id="modelId" autocomplete="off" spellcheck="false" maxlength="128"></label><label><span id="keyLabel">Personal API key</span><input id="secret" type="password" spellcheck="false" autocomplete="new-password" maxlength="2048" placeholder="Enter your restricted key"></label>
+<div class="actions"><button id="enableProvider" class="primary">Use this session</button><button id="forget" hidden>Forget key</button></div></div>
+<div class="sheet"><h2>Before you send</h2><p>When you approve a request, the English text and your key go directly to the named provider. Confirm the server name and use a key issued for that service only. Provider rates, account limits and data policies apply. Saathi asks for approval for every online draft.</p><p>Use a private device and a restricted personal key. The app keeps it in memory until you forget it, change accounts or close the session. It never uploads your key to the account database.</p><p>Use Offline for confidential or unapproved material. There is no automatic switch to an online service.</p><button id="backOffline"><svg class="ico" width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M5 12V5l7-3 7 3v7q0 6-7 10-7-4-7-10z M8.5 11.5l2.5 2.5 4.5-5"/></svg> Write offline</button></div></div>
+</section>
+<section id="account" class="page" hidden><div class="sectiontop"><div><div class="kicker">ONE ACCOUNT · ALL DEVICES</div><h1 id="accountHero">My account</h1></div></div>
+<div class="cols"><div class="sheet"><h2 id="accountTitle">Sign in with email</h2><p id="accountInfo"></p><div id="cloud">
+<div id="signIn">
+<div id="mailStep"><label for="email">SAIL email address</label>
+<input id="email" type="email" inputmode="email" placeholder="your.name@sail.in" autocomplete="email" maxlength="72" autocapitalize="none" spellcheck="false" aria-describedby="loginHint">
+<button id="sendCode" class="primary">Send OTP <span aria-hidden="true">→</span></button><button id="haveCode" class="link">I already have a code</button></div>
+<div id="verifyArea" hidden>
+<label for="code">Six-digit OTP</label><input id="code" inputmode="numeric" maxlength="6" autocomplete="one-time-code" placeholder="••••••">
+<button id="verify" class="primary">Verify &amp; continue <span aria-hidden="true">→</span></button>
+<div class="actions"><button class="link" id="editAddress">Change email</button><button class="link" id="resend">Resend OTP</button></div>
+</div>
+<p id="loginHint" role="status" aria-live="polite"></p>
+</div>
+<div id="signed" hidden><p id="syncStatus" role="status"></p><div id="conflicts"></div><div class="actions"><button id="accountSync" class="primary">Sync now</button><button id="logout">Sign out</button></div></div>
+</div></div>
+<div id="welcome" class="sheet"><div class="kicker">राजभाषा साथी</div>
+<h2>Write in English.<br>Share in <em>हिंदी</em>&nbsp;too.</h2>
+<div class="noticeSample"><b>MEETING NOTICE</b><div>Please attend the meeting on time.</div><hr><b lang="hi">बैठक की सूचना</b><div lang="hi">कृपया समय पर बैठक में उपस्थित हों।</div></div>
+<p>Translate offline after setup. Your Hindi totals and saved items follow you when you reconnect.</p></div>
+<div id="follows" class="sheet"><h2>What follows you</h2><p>Use the same verified email in every edition. Translation counts and selections, your saved email signature, placement, goals, provider choice, phrases and drafts sync to one private account.</p><p>Your drafts only enter sync when you select Save. Anything you choose to save is stored as readable text in your account database. Leave sensitive documents unsaved.</p><p>When offline, stay signed in and keep working. Reconnect and open Saathi to catch up. Use Bring in my guest work for earlier guest activity on this profile.</p><button data-page="usage">View my activity <svg class="ico" width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></button></div></div></section>
+<div id="byline">Developed by SAIL Digital Transformation Division Ranchi</div><footer><span id="footerMode"></span><span>राजभाषा साथी &nbsp; / &nbsp; 4.3.1</span></footer>
+</main><div id="toast" role="status" aria-live="polite" hidden></div>
+<dialog id="confirm"><h2 id="askTitle"></h2><p id="askBody"></p><div class="actions"><button id="decline">Cancel</button><button class="primary" id="agree">Continue</button></div></dialog>
+</div><div id="print" hidden></div></body></html>
