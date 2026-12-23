@@ -1,0 +1,54 @@
+name: Verify Saathi 4.3.1 public downloads
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/verify-release.yml']
+permissions:
+  contents: read
+jobs:
+  chromium:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Download the public Chrome archive and verify its exact SHA-256
+        run: |
+          curl -fsSL --retry 3 -o extension.zip https://github.com/parichay-india/rajbhasha-saathi-downloads/releases/download/v4.3.1/Saathi-4.3.1-Chrome.zip
+          echo 'f93e983cb581b6a7dba6d354f772d09fdac602d2193c41ee1f2dc2c6c57a7aae  extension.zip' | sha256sum -c -
+          unzip -q extension.zip -d unpacked
+          pip install playwright==1.56.0
+          python -m playwright install chromium
+      - name: Load unpacked, verify shortcut and test history without a real account
+        run: |
+          xvfb-run -a python -u - <<'PY'
+          from pathlib import Path
+          from playwright.sync_api import sync_playwright
+          folder=Path('unpacked').resolve()
+          with sync_playwright() as pw:
+              c=pw.chromium.launch_persistent_context('',channel='chromium',headless=False,args=[f'--disable-extensions-except={folder}',f'--load-extension={folder}'])
+              w=next(iter(c.service_workers),None) or c.wait_for_event('serviceworker',timeout=20000)
+              page=c.new_page()
+              errors=[]
+              page.on('pageerror',lambda err:errors.append(str(err)))
+              page.goto(w.url.replace('worker.js','index.html'))
+              page.wait_for_selector('#email')
+              commands=page.evaluate('chrome.commands.getAll()')
+              print('Registered commands',commands)
+              assert any(k['name']=='_execute_action' and k['shortcut']=='Ctrl+Shift+Y' for k in commands)
+              assert page.evaluate('chrome.runtime.getManifest().version')=='4.3.1'
+              assert page.evaluate('''async()=>{
+                const h=SaathiHistory.scope('local-check',()=>{},()=>true);
+                const count={words:2,chars:9,extra:{words:0}};
+                await h.add('Good day','शुभ दिन',count,false,'Chrome');
+                await h.add(' Good  day ','शुभ दिन',count,false,'Chrome');
+                if(h.rows().length!==1||h.days()[0].words!==2)return false;
+                const row=h.rows()[0];
+                await h.toggle([row.id],false,SaathiHistory.date(row));
+                if(h.days().length!==0)return false;
+                await h.toggle([row.id],true,SaathiHistory.date(row));
+                return h.days()[0].words===2;
+              }''')
+              assert not errors,errors
+              print('PASS unpacked extension, active shortcut, one count, reset and restore')
+              c.close()
+          PY
